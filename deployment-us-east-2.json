@@ -1,0 +1,13 @@
+﻿{
+    "region":  "us-east-2",
+    "account_id":  "780781249373",
+    "frontend_url":  "http://pad-web-780781249373-use2-20260624155017.s3-website.us-east-2.amazonaws.com",
+    "api_url":  "http://ec2-3-133-115-209.us-east-2.compute.amazonaws.com",
+    "api_public_ip":  "3.133.115.209",
+    "data_bucket":  "pad-data-780781249373-use2-20260624155017",
+    "frontend_bucket":  "pad-web-780781249373-use2-20260624155017",
+    "ec2_instance_id":  "i-001268b0fc933ad99",
+    "security_group_id":  "sg-034123c402c29fabc",
+    "iam_role":  "pad-ec2-role-20260624155017",
+    "instance_profile":  "pad-ec2-profile-20260624155017"
+}
